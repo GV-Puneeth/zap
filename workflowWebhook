@@ -41,3 +41,6 @@ pipeline {
 ====
 first.py
 print("hello world")
+
+
+add link to webhook setting..taken from pingyy
