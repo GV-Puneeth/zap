@@ -19,7 +19,7 @@ public class labc{
             wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("username")))
                 .sendKeys("836506414049");
 
-            driver.findElement(By.id("password")).sendKeys("Bj@31mMpe");
+            driver.findElement(By.id("password")).sendKeys("");
 
             driver.findElement(By.xpath("//button[@type='submit']")).click();
 
