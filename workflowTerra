@@ -27,3 +27,13 @@ resource "docker_container" "nginx" {
     external = 8070
   }
 }
+
+
+init
+fmt
+validate
+plan 
+apply
+state list
+show
+destroy
